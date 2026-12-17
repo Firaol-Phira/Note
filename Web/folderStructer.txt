@@ -1,0 +1,7 @@
+      MVC Model of folder structure
+
+1,Router:route to the controller
+
+2,Controller:Validates input, calls model, sends response.
+
+3,Model:Executes SQL queries and returns database results.

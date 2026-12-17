@@ -1,0 +1,17 @@
+          Deployment
+
+
+Steps of Deployment
+
+1,buy host 
+-server
+-domainName
+
+#by using one domainName you can create and use a lot of subdomain
+2, Database connection 
+-copy and paste the schema of your database to create the db in the rented server.
+-carefully create dbName,dbUser,dbPassword,url of server(host)
+
+3,Node setup
+-otherSetup
+-Environmental variable < > .env
