@@ -1,0 +1,81 @@
+>Introduction
+
+>Business development
+  -defining the problem
+     - clearly identfy the gab in the bussiness that you can improve with code  {- understand their workflow
+            -}
+     -Quantify the value added
+     
+     -Scoping the project
+            -functional requirements
+              { -public facing static page
+                -Employee registeration and authentication
+                -Customer management
+                }
+            -non functional requirements
+               {-Security
+                -Scalablity
+                -usablity
+                -maintainance
+                -reliable
+               }
+     -Technology Stack
+               {-Node.js and Express.js
+                -mysql for database
+                -react.js for front ende
+                -bootstrap for styling
+                -AWS for hosting the app
+                -git for version control}
+     -Timeline
+
+
+     -Project proposal
+
+     -contract
+
+>Design 
+    -System Design
+          {-Server
+           -database
+           -Architechture(microservice)
+           -The API(restfull api)
+           -client 
+           -version control
+           -deployment
+           -the monitoring
+           }
+    -wireframes
+    -UI/Ux Design
+    -database design 
+          -flag:to know the status
+          {Seven Rule
+          1,Normalize:have many tables
+          2,Avoid Redundance
+          3,Provide unique identifier
+          4,link by foreign key
+          5,keep consistance
+          6, have descriptive
+          7,carefully choose database }
+
+
+    Database 
+    Table 1:Employee
+    -employee_id(p-key)
+    -employee_email(uni)
+    -employee_active_status
+    -employee_added_date
+    Table 2:Employee-info
+     -employee_info_id(p-key)
+     -employee_id(f-key)
+     -employee_first_name
+     -employee_last_name
+     -employee_phone
+
+
+
+
+-API endpoint design
+Back-end and Front-end have to use the same style to make the system workflow correct so the front-end and back-end developer have to agree on one standard that standard we call it Api Documentation
+
+/*Design First Approach is good*/
+
