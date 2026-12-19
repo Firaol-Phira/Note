@@ -38,3 +38,7 @@ I have done for 12 Day effectvely , and it's fine
 
 9/4/19:starting day of "Abe Garage Project" 
 AbeGarageProject:9-15(7-Days)(decided)
+
+10/4/19
+>I have lost my data that i have used inside the mamp but i restart with MySQL 
+for everything skill is key.
