@@ -83,6 +83,8 @@ Back-end and Front-end have to use the same style to make the system workflow co
 
 1,set up git repository
 2,set up database locally
-/
-
-FiraolOracle@1
+/FiraolOracle@1
+3,create back-end
+  -npm init 
+  -app.js
+4,connect database with server
