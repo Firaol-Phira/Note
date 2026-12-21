@@ -1,0 +1,65 @@
+12/04/19
+I am about to rent the free vps linux server
+hostname:firaol-server
+password:firaolserver@$123
+firaolserver@simafri$123
+firaolserver@vpsfree$123
+dname:firaolserver
+
+Your domain name
+To prove that this domain is yours, add this record to its DNS zone, with the service that manages your domain:
+
+Type
+TXT
+Name
+_simafri-challenge.firaolserver.com
+Value
+simafri-domain-verification=8638987d6469f43a60f9a8902ccbc733
+
+Server Configuration Steps
+1,Signup with AWS
+AWS:stands for Amazon Web Services.
+
+EC2 stands for Elastic Compute Cloud,It is an AWS service that allows you to create and manage virtual servers,These virtual servers are called EC2 instances.
+
+Linux:is an operating system, just like Windows. and run app like:Ngnix,Mysql.
+
+>Think of Linux as the foundation, while Ubuntu is one complete operating system built using the Linux kernel.
+
+2,Create Server means create instance in AWS
+>Choose OS with version
+
+3, Connect through terminal or cyber duck
+
+4,Generate ssh key for github and add it
+
+5, Install mysql on server 
+
+6,login to mysql and change the user password
+
+7,install php-my-admin with apache and php
+
+>phpMyAdmin is a web-based database management tool for MySQL and MariaDB.
+
+>Apache is a web server software,Its job is to receive requests from web browsers and deliver website content to users.
+
+8,Connect apache and php-my-admin through vim editor
+
+9, import database to server 
+
+10,install node with node version manager(nvm), and also install npm 
+
+11,commit and push the local code to git hub
+
+12,clone to server and install dependence
+
+13,Start the back-end with process manager(PM2)
+
+14,Deploye front-end and serve by server.js
+>install module
+>df -h to check the storage
+>npm run build to change the react to js, html and css build folder
+
+15, serve by apache 
+
+16, Change the name ip to domain name
