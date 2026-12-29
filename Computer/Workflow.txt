@@ -1,0 +1,39 @@
+20/4/19
+    
+    The complete data workflow
+
+The simplified workflow is:
+
+Input → Storage → RAM → Cache → Registers → CPU Processing → Output
+
+- SSD = Library where books are stored.
+- RAM(Main Memory) = Desk where you place the books you are currently studying.
+- CPU = Person reading and working with those books.
+
+Microprocessor: The physical integrated circuit that implements the CPU.
+
+
+HighLevel language and Assembly language
+
+A High-Level Language (HLL) is a programming language designed to be easier for humans to read, write, and understand.
+
+Assembly Language is a low-level programming language that uses short symbolic instructions (mnemonics) to represent operations that a processor can perform.
+
+Similar=========
+
+
+Java----result = 10 + 20
+
+-Easier to develop large applications
+
+Assembly----MOV AX, 10
+            MOV BX, 20
+            ADD AX, BX
+
+-More detailed processor-level programming
+Binary----10110000 00001010
+          10110011 00010100
+          00000000 11011000
+
+
+#Assembly is particularly useful when you need close control over the processor and hardware.

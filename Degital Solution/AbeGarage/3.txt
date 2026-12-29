@@ -1,0 +1,33 @@
+AbeGarage>WorkFlow
+
+>I am building my work flow with this AbeGarage Project 😎.
+
+Context 
+>In website development the concept that we can use to transfer the properties to a child is called propsDriling , but now adays context is used as preference
+
+
+    Authentication & Autherization
+
+Authentication > who is this
+
+Autherization > have an access or not
+
+Autherization:we can protect the page from unAutherized users by 
+-using private rout pattern
+-conditionally restrict
+
+       GithubWorkflow
+>WorkFlow:Sequence of process
+>continuous integration continuous development is common in website development
+
+GithubWorkflow
+-create repository
+-clone
+-create new branch
+-commit to new branch
+-push new branch to remote repository
+-open pull request
+-Merge
+-delete new branch
+
+date-fns :used to format created date
